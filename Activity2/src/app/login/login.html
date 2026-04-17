@@ -1,0 +1,40 @@
+<div class="login-wrapper">
+
+  <div class="login-card">
+
+    <h1>LOGIN</h1>
+    <p class="subtitle">TO CONTINUE</p>
+
+    <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+
+      <!-- Email -->
+      <div class="input-group">
+        <input
+          type="email"
+          formControlName="email"
+          placeholder="someone@email.com">
+      </div>
+
+      <!-- Password -->
+      <div class="input-group">
+        <input
+          type="password"
+          formControlName="password"
+          placeholder="••••••••••">
+      </div>
+
+      <!-- Button -->
+      <button type="submit" class="login-btn">
+        LOGIN
+      </button>
+
+    </form>
+
+    <!-- Message -->
+    <p class="error" *ngIf="message">
+      {{ message }}
+    </p>
+
+  </div>
+
+</div>

@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* BACKGROUND */
+
+.dashboard-wrapper {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(135deg, #a8c0c7, #8fa6c8);
+}
+
+/* CARD */
+
+.dashboard-card {
+  width: 420px;
+  padding: 40px;
+
+  background: rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(20px);
+
+  border-radius: 20px;
+  box-shadow: 0 12px 25px rgba(0,0,0,0.1);
+
+  text-align: center;
+}
+
+/* TITLE */
+
+.dashboard-card h1 {
+  font-size: 34px;
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+/* USER NAME */
+
+.username {
+  font-size: 18px;
+  color: #34495e;
+  margin-bottom: 30px;
+}
+
+/* EMPTY BOX */
+
+.empty-box {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  margin-bottom: 30px;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.08);
+}
+
+.empty-box p {
+  font-size: 16px;
+  color: #666;
+}
+
+/* BUTTON */
+
+.logout-btn {
+  width: 100%;
+  padding: 12px;
+
+  background: #1da1a3;
+  color: white;
+
+  border: none;
+  border-radius: 10px;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.logout-btn:hover {
+  background: #168a8c;
+}
